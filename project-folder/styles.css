@@ -1,0 +1,81 @@
+body {
+    background: url("../images/ink-bg.jpg") no-repeat center center fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    color: white;
+    text-shadow: 1px 1px 3px black;
+    font-family: 'changa', sans-serif;
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+h1 {
+    font-size: 2em;
+    margin-bottom: 1em;
+    text-shadow: 2px 2px #333;
+}
+
+button {
+    background-color: #fce100;
+    color: #222;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: 1px 1px 4px rgba(0,0,0,0.2);
+    transition: transform 0.2s ease;
+    text-align: center;
+    margin: 0 auto;
+    display: block;
+}
+
+button:hover {
+    transform: scale(1.1);
+    background-color: #ffd700;
+}
+
+.center-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.player-inputs {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.player-inputs input {
+    margin: 5px;
+    padding: 8px;
+    width: 200px;
+    border-radius: 5px;
+    border: 1px solid #aaa;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 2em;
+}
+
+li {
+    background-color: rgba(0,0,0,0.3);
+    margin: 1em auto;
+    padding: 1em;
+    max-width: 300px;
+    border-radius: 15px;
+    font-size: 1.1em;
+    box-shadow: 0 0 10px rgba(255,255,255,0.2);
+}
