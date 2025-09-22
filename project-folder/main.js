@@ -72,3 +72,25 @@ btn.addEventListener("click", function () {
     </ul>
     `;
 });
+
+// ページ入場アニメ 
+window.addEventListener('DOMContentLoaded', () => {
+    document.body.classList.add('is-ready');
+});
+
+// スクロールリビール
+const revealEls = document.querySelectorAll('.reveal');
+if('intersectionObserver' in window) {
+    const io = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if(entry.isIntersecting) {
+                entry.target.classList.add('in');
+                io.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.15 });
+
+    revealEls.forEach(e1 => io.observe(e1));
+} else {
+    revealEls.forEach(e1 => e1.classList.add('in'));
+}

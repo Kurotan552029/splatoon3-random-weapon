@@ -15,6 +15,40 @@ body {
 
 }
 
+
+/* ページ入場アニメ */
+.page-enter {
+    opacity: 0;
+    transform: translateY(8px);
+    transition: opacity .6s ease, transform .6s ease;
+}
+
+.page-enter.is-ready {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .page-enter {transition: none !important; }
+}
+
+/* スクロールリビール */
+.reveal {
+    opacity: 0;
+    transform: translateY(12px);
+    transition: opacity .7s ease, transform .7s ease;
+    will-change: transform, opacity;
+}
+
+.reveal.in {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .reveal { transition: none !important; }
+}
+
 h1 {
     font-size: 2em;
     margin-bottom: 1em;
